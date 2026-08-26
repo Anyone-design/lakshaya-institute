@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lakshya Institute | Premier Coaching by Deepak Sir (NIET Alumnus) | Classes 9th-12th, IIT-JEE, NEET & NDA</title>
+  <meta name="description" content="Lakshya Institute - Master Mathematics, Physics & Chemistry with Deepak Sir (B.Tech CS, NIET). Specialized coaching for Classes 9th-12th, IIT-JEE, NEET & NDA. 2-Day Free Demo Class. Call +91 9315071619.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="./assets/images/logo.jpg">
+
+  <!-- Google Fonts: Outfit, Montserrat, Plus Jakarta Sans, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0F172A',
+              blue: '#1D4ED8',
+              'blue-hover': '#1E40AF',
+              'blue-light': '#DBEAFE',
+              amber: '#D97706',
+              'amber-hover': '#B45309',
+              'amber-light': '#FEF3C7',
+              canvas: '#E2E8F0',
+              surface: '#FFFFFF',
+              border: '#CBD5E1',
+            }
+          },
+          fontFamily: {
+            heading: ['Outfit', 'Montserrat', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      background-color: #E2E8F0;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    
+    /* Interactive Card Hover & Lift */
+    .interactive-card {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+    .interactive-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 32px -8px rgba(15, 23, 42, 0.14), 0 8px 16px -4px rgba(15, 23, 42, 0.08);
+      border-color: #93C5FD;
+    }
+
+    /* Button Lift */
+    .lift-btn {
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+    }
+    .lift-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px -3px rgba(217, 119, 6, 0.45);
+    }
+    .lift-btn:active {
+      transform: translateY(0);
+    }
+
+    .blue-lift-btn {
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+    }
+    .blue-lift-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px -3px rgba(29, 78, 216, 0.4);
+    }
+    .blue-lift-btn:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slate-200 text-slate-900 antialiased selection:bg-amber-200 selection:text-amber-950">
+
+  <div id="root">
+    <!-- ================= 1. CLEAN NAVIGATION BAR ================= -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300 py-3 shadow-xs">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between">
+          
+          <!-- Brand Logo & Hindi Tagline -->
+          <a href="#" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-blue-600 rounded-xl p-1">
+            <div class="w-10 h-10 rounded-xl overflow-hidden bg-white border border-slate-200 shadow-xs flex items-center justify-center p-0.5 group-hover:border-blue-600 group-hover:scale-105 transition-all">
+              <img src="./assets/images/logo.jpg" alt="Lakshya Institute Emblem" class="w-full h-full object-cover rounded-lg">
+            </div>
+            <div class="flex flex-col">
+              <div class="flex items-center gap-1.5">
+                <span class="font-heading text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight group-hover:text-blue-700 transition-colors">
+                  Lakshya
+                </span>
+                <span class="font-heading text-xl sm:text-2xl font-medium text-blue-600">
+                  Institute
+                </span>
+              </div>
+              <span class="text-[11px] sm:text-xs font-semibold text-slate-500 tracking-wide">
+                हमारा लक्ष्य, आपकी सफलता
+              </span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <nav class="hidden lg:flex items-center gap-8" aria-label="Main Navigation">
+            <a href="#about" class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors py-1 hover:-translate-y-0.5 inline-block">About Deepak Sir</a>
+            <a href="#programs" class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors py-1 hover:-translate-y-0.5 inline-block">Programs</a>
+            <a href="#advantage" class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors py-1 hover:-translate-y-0.5 inline-block">The Advantage</a>
+            <a href="#methodology" class="text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors py-1 hover:-translate-y-0.5 inline-block">Methodology</a>
+          </nav>
+
+          <!-- Header Actions -->
+          <div class="hidden sm:flex items-center gap-4">
+            <a href="tel:+919315071619" class="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-blue-600 px-3 py-2 rounded-xl bg-white/70 hover:bg-white border border-slate-200/80 transition-all shadow-xs" aria-label="Call Deepak Sir at +91 9315071619">
+              <div class="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div class="text-left">
+                <span class="block text-[10px] text-slate-400 uppercase tracking-wider font-bold">Helpline</span>
+                <span class="font-bold text-slate-900">+91 9315071619</span>
+              </div>
+            </a>
+
+            <a href="#demo" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-extrabold rounded-xl bg-amber-600 hover:bg-amber-700 text-white lift-btn cursor-pointer shadow-md">
+              <span>Book Free Demo</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            </a>
+          </div>
+
+          <!-- Mobile Hamburger Toggle -->
+          <div class="flex items-center gap-2 lg:hidden">
+            <a href="tel:+919315071619" class="p-2 text-slate-700 hover:text-slate-950 rounded-lg bg-slate-100 border border-slate-300 sm:hidden">
+              <svg class="w-4 h-4 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </a>
+            <button id="mobile-menu-btn-root" type="button" class="p-2 text-slate-800 hover:text-slate-950 rounded-lg hover:bg-slate-100 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600" aria-label="Toggle navigation menu">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu-root" class="fixed inset-0 z-50 hidden">
+      <div id="mobile-backdrop-root" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm"></div>
+      <div class="fixed inset-y-0 right-0 w-full max-w-xs bg-white border-l border-slate-300 shadow-2xl p-6 flex flex-col justify-between z-50">
+        <div>
+          <div class="flex items-center justify-between pb-5 border-b border-slate-300">
+            <div class="flex items-center gap-3">
+              <img src="./assets/images/logo.jpg" alt="Lakshya Logo" class="w-9 h-9 rounded-lg object-cover border border-slate-300">
+              <div>
+                <span class="font-heading font-extrabold text-lg text-slate-950 block leading-tight">Lakshya</span>
+                <span class="text-[10px] text-blue-700 font-bold block">हमारा लक्ष्य, आपकी सफलता</span>
+              </div>
+            </div>
+            <button id="mobile-close-btn-root" class="p-2 text-slate-500 hover:text-slate-900 rounded-lg">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </div>
+          <nav class="mt-6 flex flex-col gap-2">
+            <a href="#about" class="mobile-nav-link-root px-4 py-2.5 text-slate-800 hover:text-blue-700 hover:bg-slate-100 rounded-xl font-bold">About Deepak Sir</a>
+            <a href="#programs" class="mobile-nav-link-root px-4 py-2.5 text-slate-800 hover:text-blue-700 hover:bg-slate-100 rounded-xl font-bold">Programs</a>
+            <a href="#advantage" class="mobile-nav-link-root px-4 py-2.5 text-slate-800 hover:text-blue-700 hover:bg-slate-100 rounded-xl font-bold">The Advantage</a>
+            <a href="#methodology" class="mobile-nav-link-root px-4 py-2.5 text-slate-800 hover:text-blue-700 hover:bg-slate-100 rounded-xl font-bold">4-Step Methodology</a>
+          </nav>
+        </div>
+        <div class="pt-6 border-t border-slate-300 flex flex-col gap-3">
+          <a href="tel:+919315071619" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl border border-slate-300 bg-slate-100 text-slate-900 text-sm font-bold">
+            <svg class="w-4 h-4 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <span>+91 9315071619</span>
+          </a>
+          <a href="#demo" class="mobile-nav-link-root flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-amber-600 text-white font-extrabold text-sm shadow-md">
+            <span>Book Free Demo</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- ================= 2. HERO SECTION (PHOTO UNOBSTRUCTED) ================= -->
+      <section class="relative pt-32 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-slate-100 via-slate-200 to-slate-200 overflow-hidden border-b border-slate-300">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            
+            <!-- Left Column: Content -->
+            <div class="lg:col-span-7 flex flex-col items-start text-left">
+              <div class="mb-5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-600 animate-ping"></span>
+                <span>Admissions Open for Academic Session 2026–27</span>
+              </div>
+
+              <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight leading-[1.2] mb-5">
+                Master <span class="text-blue-700">Mathematics</span>, Physics & Chemistry with Proven Results.
+              </h1>
+
+              <p class="text-base sm:text-lg text-slate-700 font-medium leading-relaxed max-w-xl mb-8">
+                Conceptual clarity, expert mentorship, and guaranteed score improvement for Classes 9th–12th, IIT-JEE, NEET & NDA by <strong>Deepak Sir</strong> (NIET Alumnus).
+              </p>
+
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 w-full sm:w-auto mb-10">
+                <a href="#demo" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm sm:text-base font-extrabold rounded-xl bg-amber-600 hover:bg-amber-700 text-white lift-btn shadow-md">
+                  <span>Claim 2-Day Free Demo Class</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+                <a href="#programs" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-bold rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-300 hover:border-blue-600 text-slate-800 transition-all shadow-sm">
+                  <span>Explore Courses</span>
+                </a>
+              </div>
+
+              <!-- 4-Card Trust Counters (Unobstructed, balanced) -->
+              <div class="pt-6 border-t border-slate-300 w-full grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <div class="bg-white p-3.5 rounded-xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-xl sm:text-2xl font-black text-slate-950 block leading-tight">10+ Years</span>
+                  <span class="text-[11px] sm:text-xs font-bold text-slate-600">Teaching Exp</span>
+                </div>
+                <div class="bg-white p-3.5 rounded-xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-xl sm:text-2xl font-black text-blue-700 block leading-tight">500+</span>
+                  <span class="text-[11px] sm:text-xs font-bold text-slate-600">Students Mentored</span>
+                </div>
+                <div class="bg-white p-3.5 rounded-xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-xl sm:text-2xl font-black text-amber-600 block leading-tight">98%</span>
+                  <span class="text-[11px] sm:text-xs font-bold text-slate-600">Grade Improvement</span>
+                </div>
+                <div class="bg-white p-3.5 rounded-xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-xl sm:text-2xl font-black text-emerald-700 block leading-tight">100%</span>
+                  <span class="text-[11px] sm:text-xs font-bold text-slate-600">Score Boost</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Visual Frame (Unobstructed) -->
+            <div class="lg:col-span-5 flex flex-col items-center">
+              <div class="relative w-full max-w-md rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-white group interactive-card">
+                <div class="aspect-[4/3] overflow-hidden">
+                  <img src="./assets/images/hero-classroom.jpg" alt="Lakshya Institute Smart Classroom" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-105">
+                </div>
+                <div class="p-4 bg-white border-t border-slate-200 flex items-center justify-between">
+                  <div>
+                    <span class="text-xs font-black text-blue-700 uppercase tracking-wider block">Interactive Smart Classroom</span>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">Concept-Building & Doubt Clearing Batches</span>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-blue-100 text-blue-800 border border-blue-200 text-xs font-extrabold">Est. 2015</span>
+                </div>
+              </div>
+
+              <div class="mt-3.5 flex items-center gap-2 text-xs font-bold text-slate-700 bg-white/80 px-4 py-2 rounded-full border border-slate-300 shadow-xs">
+                <span class="text-amber-600">★</span>
+                <span>Proven track record across CBSE, ICSE, IIT-JEE & NDA aspirants</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. ABOUT DEEPAK SIR ================= -->
+      <section id="about" class="py-20 bg-slate-100 border-b border-slate-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-black uppercase tracking-wider text-blue-700 bg-blue-100 px-3.5 py-1 rounded-full border border-blue-300 inline-block mb-3">
+              Founder & Academic Director
+            </span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight">
+              Guided by Expertise, <span class="text-blue-700">Driven by Student Success</span>
+            </h2>
+            <p class="mt-3 text-sm sm:text-base text-slate-700 font-medium">
+              Meet Deepak Sir—computer science engineering alumnus from NIET with 10+ years dedicated to simplifying high school STEM subjects.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5">
+              <div class="relative mx-auto max-w-sm">
+                <div class="rounded-3xl overflow-hidden shadow-lg border-4 border-white bg-white interactive-card group">
+                  <div class="aspect-square overflow-hidden bg-slate-200">
+                    <img src="./assets/images/deepak-sir.jpg" alt="Deepak Sir - Founder" class="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-105">
+                  </div>
+                  <div class="p-5 bg-slate-900 text-white text-left">
+                    <div class="flex items-center justify-between mb-1">
+                      <h3 class="font-heading text-xl font-bold text-white">Deepak Sir</h3>
+                      <span class="px-2.5 py-0.5 rounded-full bg-blue-600/30 text-blue-300 text-xs font-bold border border-blue-400/40">Alumnus, NIET</span>
+                    </div>
+                    <p class="text-xs text-amber-400 font-bold mb-2">B.Tech in Computer Science & Engineering (2011–15)</p>
+                    <p class="text-xs text-slate-300">10+ Years dedicated mentoring experience since 2015.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col gap-6 text-left">
+              <p class="text-slate-800 text-base sm:text-lg leading-relaxed font-normal">
+                Deepak Sir founded Lakshya Institute in 2015 to replace rote memorization with intuitive logic. His engineering-based methodology breaks complex formulas into manageable mental models, allowing students to approach Board and competitive exams with complete confidence.
+              </p>
+
+              <div class="p-5 rounded-2xl bg-amber-50 border-l-4 border-amber-600 border border-amber-200 shadow-xs interactive-card">
+                <blockquote class="text-base sm:text-lg font-semibold italic text-slate-900">
+                  "Mathematics isn't a subject to fear—it's a score-booster waiting for the right approach."
+                </blockquote>
+                <span class="text-xs text-slate-700 font-bold mt-2 block">— Deepak Sir, NIET 2015 Alumnus</span>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 pt-2">
+                <div class="bg-white p-4 rounded-2xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-2xl sm:text-3xl font-black text-slate-950 block leading-tight">10+</span>
+                  <span class="text-xs font-extrabold text-blue-700 block mt-0.5">Years Teaching</span>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-2xl sm:text-3xl font-black text-blue-700 block leading-tight">500+</span>
+                  <span class="text-xs font-extrabold text-blue-700 block mt-0.5">Students Mentored</span>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-2xl sm:text-3xl font-black text-amber-600 block leading-tight">7+</span>
+                  <span class="text-xs font-extrabold text-amber-700 block mt-0.5">Subject Experts</span>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-slate-300 shadow-xs interactive-card">
+                  <span class="font-heading text-2xl sm:text-3xl font-black text-emerald-700 block leading-tight">100%</span>
+                  <span class="text-xs font-extrabold text-emerald-800 block mt-0.5">Concept-First</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. FEATURED PROGRAMS ================= -->
+      <section id="programs" class="py-20 bg-slate-200 border-b border-slate-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-black uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full border border-amber-300 inline-block mb-3">
+              Academic Offerings
+            </span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight">
+              Featured Coaching Programs
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-slate-700 font-medium">
+              Focused, score-oriented batches tailored for Board examinations and national entrance tests.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-300 shadow-md interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center font-black text-xl border border-amber-200 group-hover:scale-110 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                      ∑
+                    </div>
+                    <div>
+                      <h3 class="font-heading text-xl sm:text-2xl font-extrabold text-slate-950 group-hover:text-amber-700 transition-colors">
+                        Mathematics Specialization
+                      </h3>
+                      <span class="text-xs font-bold text-blue-700">Classes 9th–12th | IIT-JEE | NDA | CBSE | ICSE</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-amber-50 text-amber-950 text-xs sm:text-sm font-bold italic mb-4 border border-amber-200">
+                  "Afraid of Math? Innovation meets simple problem-solving techniques."
+                </div>
+
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mb-5 font-normal">
+                  Engineered by Deepak Sir to make algebra, calculus, and trigonometry intuitive, ensuring high precision in both board steps and competitive MCQ speed.
+                </p>
+
+                <div class="space-y-2.5 mb-6">
+                  <div class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-800">
+                    <span class="text-amber-600 font-black mt-0.5">✓</span>
+                    <span><strong>Full-Score Strategy:</strong> Board-specific answer presentation and step-marking drills.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-800">
+                    <span class="text-amber-600 font-black mt-0.5">✓</span>
+                    <span><strong>Graded Problem Sets:</strong> Tiered practice from NCERT to past 15-year entrance questions.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-800">
+                    <span class="text-amber-600 font-black mt-0.5">✓</span>
+                    <span><strong>Speed Shortcuts:</strong> Formula reduction techniques tailored for JEE & NDA time limits.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <span class="text-xs text-slate-600 font-semibold">Offline Classroom & Online Live</span>
+                <a href="#demo" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-extrabold text-xs sm:text-sm lift-btn transition-colors text-center shadow-xs">
+                  Enroll in Math Batch
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-300 shadow-md interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-blue-100 text-blue-800 flex items-center justify-center font-black text-xl border border-blue-200 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                      ⚛
+                    </div>
+                    <div>
+                      <h3 class="font-heading text-xl sm:text-2xl font-extrabold text-slate-950 group-hover:text-blue-700 transition-colors">
+                        Physics & Chemistry Masterclass
+                      </h3>
+                      <span class="text-xs font-bold text-blue-700">Classes 11th–12th | IIT-JEE | NEET</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-blue-50 text-blue-950 text-xs sm:text-sm font-bold italic mb-4 border border-blue-200">
+                  "Complex concepts made simple through deep conceptual learning and numerical practice."
+                </div>
+
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mb-5 font-normal">
+                  Connecting fundamental physical laws with chemical reactions through real-world applications and step-by-step numerical mastery.
+                </p>
+
+                <div class="space-y-2.5 mb-6">
+                  <div class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-800">
+                    <span class="text-blue-700 font-black mt-0.5">✓</span>
+                    <span><strong>Mechanism Breakdown:</strong> Visual clarity for Organic electron-shifts & Inorganic coordination.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-800">
+                    <span class="text-blue-700 font-black mt-0.5">✓</span>
+                    <span><strong>Practical Application:</strong> Physics numericals solved with intuitive free-body diagrams.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-800">
+                    <span class="text-blue-700 font-black mt-0.5">✓</span>
+                    <span><strong>Targeted Numerical Series:</strong> Dedicated 3-tier calculations for JEE Advanced and NEET.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <span class="text-xs text-slate-600 font-semibold">Offline Classroom & Online Live</span>
+                <a href="#demo" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-extrabold text-xs sm:text-sm blue-lift-btn transition-colors text-center shadow-xs">
+                  Enroll in Science Batch
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. THE LAKSHYA ADVANTAGE ================= -->
+      <section id="advantage" class="py-20 bg-slate-100 border-b border-slate-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-black uppercase tracking-wider text-blue-700 bg-blue-100 px-3.5 py-1 rounded-full border border-blue-300 inline-block mb-3">
+              Why Choose Us
+            </span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight">
+              The Lakshya Advantage
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-slate-700 font-medium">
+              A balanced academic ecosystem built for clarity, consistency, and top percentiles.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold mb-4 border border-blue-200 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"/></svg>
+                </div>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mb-2 group-hover:text-blue-700 transition-colors">Qualified Mentors</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+                  Led directly by Deepak Sir (B.Tech, NIET) with experienced faculty offering personalized guidance.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold mb-4 border border-blue-200 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mb-2 group-hover:text-blue-700 transition-colors">Complete Syllabus Coverage</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+                  Timely milestone completion with dedicated 60+ days reserved exclusively for full-length revision mocks.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold mb-4 border border-blue-200 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                </div>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mb-2 group-hover:text-blue-700 transition-colors">Comprehensive Material</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+                  Curated notes, formula sheets, and targeted daily practice sets (DPPs) focused on exam retention.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold mb-4 border border-blue-200 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                </div>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mb-2 group-hover:text-blue-700 transition-colors">Regular Assessments</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+                  Weekly exam-simulated test series with transparent performance analytics shared with parents.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold mb-4 border border-blue-200 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mb-2 group-hover:text-blue-700 transition-colors">Flexible Learning Modes</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+                  Seamless choice between interactive live online sessions and focused in-person offline classes.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold mb-4 border border-blue-200 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </div>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mb-2 group-hover:text-blue-700 transition-colors">Risk-Free Trial</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+                  Experience the methodology firsthand with an unconditional 2-Day Free Demo class before joining.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. 4-STEP METHODOLOGY ================= -->
+      <section id="methodology" class="py-20 bg-slate-200 border-b border-slate-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-black uppercase tracking-wider text-blue-700 bg-blue-100 px-3.5 py-1 rounded-full border border-blue-300 inline-block mb-3">
+              Teaching Pipeline
+            </span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight">
+              4-Step Score Acceleration
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-slate-700 font-medium">
+              A systematic, step-by-step approach designed to convert theoretical knowledge into exam-day speed.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <span class="text-xs font-black text-blue-700 uppercase tracking-wider">Step 01</span>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mt-1 mb-2 group-hover:text-blue-700 transition-colors">Concept Building</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  Deep dive into fundamentals and proofs so you understand the "why" behind every formula.
+                </p>
+              </div>
+              <span class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-bold text-emerald-700 flex items-center gap-1">
+                ✓ Core Mental Models
+              </span>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <span class="text-xs font-black text-blue-700 uppercase tracking-wider">Step 02</span>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mt-1 mb-2 group-hover:text-blue-700 transition-colors">Practice & Numericals</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  Progressive problem solving from standard textbook baselines to advanced entrance questions.
+                </p>
+              </div>
+              <span class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-bold text-emerald-700 flex items-center gap-1">
+                ✓ Tiered Question Mastery
+              </span>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <span class="text-xs font-black text-blue-700 uppercase tracking-wider">Step 03</span>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mt-1 mb-2 group-hover:text-blue-700 transition-colors">Weekly Testing</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  Simulated exam-pattern tests designed to build speed, eliminate negative marking, and manage time.
+                </p>
+              </div>
+              <span class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-bold text-emerald-700 flex items-center gap-1">
+                ✓ Speed & Precision Reports
+              </span>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-300 shadow-sm interactive-card flex flex-col justify-between group">
+              <div>
+                <span class="text-xs font-black text-blue-700 uppercase tracking-wider">Step 04</span>
+                <h3 class="font-heading text-lg font-extrabold text-slate-950 mt-1 mb-2 group-hover:text-blue-700 transition-colors">Revision & Score Boost</h3>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  Personalized 1-on-1 doubt clearing with Deepak Sir to turn individual weak areas into strengths.
+                </p>
+              </div>
+              <span class="mt-4 pt-3 border-t border-slate-200 text-[11px] font-bold text-emerald-700 flex items-center gap-1">
+                ✓ 1-on-1 Mentorship
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. DEMO BOOKING ================= -->
+      <section id="demo" class="py-20 bg-slate-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="rounded-3xl bg-white border-2 border-slate-300 shadow-xl p-6 sm:p-10 interactive-card">
+            <div class="text-center max-w-xl mx-auto mb-8">
+              <span class="text-xs font-black uppercase tracking-wider text-amber-900 bg-amber-100 px-3.5 py-1 rounded-full border border-amber-300 inline-block mb-2.5">
+                100% Free • No Payment Required
+              </span>
+              <h2 class="font-heading text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-950">
+                Book Your 2-Day Free Demo Class
+              </h2>
+              <p class="mt-2 text-xs sm:text-sm text-slate-700 font-medium">
+                Attend two full interactive sessions with Deepak Sir (Offline or Online) before making any admission decision.
+              </p>
+            </div>
+
+            <div id="demo-success-box-root" class="hidden p-6 sm:p-8 rounded-2xl bg-emerald-50 border-2 border-emerald-400 text-center max-w-xl mx-auto mb-4">
+              <div class="w-12 h-12 rounded-full bg-emerald-600 text-white flex items-center justify-center mx-auto mb-3 font-black text-2xl shadow-sm">✓</div>
+              <h3 class="font-heading text-xl sm:text-2xl font-bold text-emerald-950 mb-1">Slot Reserved Successfully!</h3>
+              <p class="text-xs sm:text-sm text-emerald-900 mb-4 font-medium">
+                Thank you, <strong id="success-student-name-root">Student</strong>! We have received your demo request.
+              </p>
+              <div class="bg-white rounded-xl p-4 border border-emerald-200 text-left text-xs sm:text-sm space-y-1.5 mb-5 text-slate-800">
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">Student:</span><span id="summary-name-root" class="font-bold text-slate-950"></span></div>
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">Phone:</span><span id="summary-phone-root" class="font-bold text-slate-950"></span></div>
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">Class & Goal:</span><span id="summary-class-root" class="font-bold text-slate-950"></span></div>
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">Batch Format:</span><span id="summary-mode-root" class="font-bold text-blue-700"></span></div>
+              </div>
+              <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a id="whatsapp-confirm-btn-root" href="#" target="_blank" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs sm:text-sm shadow-sm transition-colors">
+                  Confirm on WhatsApp
+                </a>
+                <button id="book-another-btn-root" type="button" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 font-bold text-xs sm:text-sm hover:bg-slate-50 transition-colors">
+                  Book Another
+                </button>
+              </div>
+            </div>
+
+            <form id="demo-form-root" class="space-y-5 max-w-2xl mx-auto" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5 text-left">
+                  <label for="input-studentName-root" class="block text-xs font-black uppercase tracking-wider text-slate-800">
+                    Student Name <span class="text-amber-600">*</span>
+                  </label>
+                  <input type="text" id="input-studentName-root" required placeholder="e.g. Rahul Sharma" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-950 placeholder-slate-400 text-sm focus:outline-none focus:border-blue-600 focus:bg-white focus:ring-2 focus:ring-blue-600/20 transition-all font-medium">
+                  <p id="error-studentName-root" class="hidden text-xs text-red-600 font-semibold">Please enter the student's name.</p>
+                </div>
+
+                <div class="space-y-1.5 text-left">
+                  <label for="input-phone-root" class="block text-xs font-black uppercase tracking-wider text-slate-800">
+                    Mobile Number <span class="text-amber-600">*</span>
+                  </label>
+                  <input type="tel" id="input-phone-root" maxlength="10" required placeholder="10-digit phone number" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-950 placeholder-slate-400 text-sm focus:outline-none focus:border-blue-600 focus:bg-white focus:ring-2 focus:ring-blue-600/20 transition-all font-medium">
+                  <p id="error-phone-root" class="hidden text-xs text-red-600 font-semibold">Please enter a valid 10-digit mobile number.</p>
+                </div>
+
+                <div class="space-y-1.5 text-left">
+                  <label for="input-class-root" class="block text-xs font-black uppercase tracking-wider text-slate-800">
+                    Class <span class="text-amber-600">*</span>
+                  </label>
+                  <select id="input-class-root" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-950 text-sm focus:border-blue-600 focus:bg-white focus:ring-2 focus:ring-blue-600/20 focus:outline-none transition-all font-medium">
+                    <option value="9th">Class 9th</option>
+                    <option value="10th">Class 10th</option>
+                    <option value="11th" selected>Class 11th</option>
+                    <option value="12th">Class 12th</option>
+                    <option value="Dropper">Dropper</option>
+                  </select>
+                </div>
+
+                <div class="space-y-1.5 text-left">
+                  <label for="input-target-root" class="block text-xs font-black uppercase tracking-wider text-slate-800">
+                    Target Exam <span class="text-amber-600">*</span>
+                  </label>
+                  <select id="input-target-root" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-950 text-sm focus:border-blue-600 focus:bg-white focus:ring-2 focus:ring-blue-600/20 focus:outline-none transition-all font-medium">
+                    <option value="IIT-JEE" selected>IIT-JEE</option>
+                    <option value="NEET">NEET</option>
+                    <option value="NDA">NDA</option>
+                    <option value="Board Exams">Board Exams (CBSE/ICSE)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="pt-1 text-left">
+                <label class="block text-xs font-black uppercase tracking-wider text-slate-800 mb-2">
+                  Class Mode <span class="text-amber-600">*</span>
+                </label>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border-2 border-blue-600 bg-blue-50 text-slate-950 cursor-pointer text-xs sm:text-sm font-bold shadow-xs">
+                    <input type="radio" name="classModeRoot" value="Offline Classroom" checked class="w-4 h-4 text-blue-600">
+                    <span>Offline Classroom Batch (Center)</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-700 hover:border-slate-400 cursor-pointer text-xs sm:text-sm font-semibold">
+                    <input type="radio" name="classModeRoot" value="Online Interactive" class="w-4 h-4 text-blue-600">
+                    <span>Live Interactive Online</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="pt-2">
+                <button id="submit-demo-btn-root" type="submit" class="w-full py-3.5 px-6 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-black text-sm sm:text-base lift-btn transition-all shadow-md">
+                  Claim 2-Day Free Demo Pass Now
+                </button>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-center justify-between text-xs text-slate-600 pt-2 gap-2 font-medium">
+                <span>✓ Zero upfront fee. No credit card required.</span>
+                <span>Parent consultation hours: <strong>10:00 AM – 12:00 PM</strong> daily.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= 8. FOOTER (BALANCED DARK SLATE) ================= -->
+    <footer class="bg-slate-800 border-t border-slate-700 text-slate-300 pt-12 pb-10 text-xs sm:text-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-700">
+          <div>
+            <div class="flex items-center gap-2.5 mb-3">
+              <img src="./assets/images/logo.jpg" alt="Lakshya Logo" class="w-8 h-8 rounded-lg object-cover border border-slate-600">
+              <div>
+                <span class="font-heading text-base font-extrabold text-white block leading-tight">Lakshya Institute</span>
+                <span class="text-[10px] text-amber-400 font-bold">हमारा लक्ष्य, आपकी सफलता</span>
+              </div>
+            </div>
+            <p class="text-xs text-slate-300 leading-relaxed mb-3">
+              Conceptual coaching for high-school and competitive examinations led by Deepak Sir (B.Tech, NIET).
+            </p>
+          </div>
+
+          <div>
+            <h4 class="font-heading font-bold text-white mb-3 uppercase tracking-wider text-xs">Programs</h4>
+            <ul class="space-y-2 text-xs text-slate-300">
+              <li><a href="#programs" class="hover:text-amber-400 transition-colors">Mathematics Specialization (9th–12th)</a></li>
+              <li><a href="#programs" class="hover:text-amber-400 transition-colors">IIT-JEE & NDA Mathematics</a></li>
+              <li><a href="#programs" class="hover:text-amber-400 transition-colors">Physics & Chemistry Masterclass</a></li>
+              <li><a href="#demo" class="text-amber-400 font-bold hover:underline">→ Book Free 2-Day Trial Batch</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-heading font-bold text-white mb-3 uppercase tracking-wider text-xs">Quick Links</h4>
+            <ul class="space-y-2 text-xs text-slate-300">
+              <li><a href="#about" class="hover:text-amber-400 transition-colors">About Deepak Sir (NIET Alumnus)</a></li>
+              <li><a href="#advantage" class="hover:text-amber-400 transition-colors">The Lakshya Advantage</a></li>
+              <li><a href="#methodology" class="hover:text-amber-400 transition-colors">4-Step Methodology</a></li>
+              <li><a href="#demo" class="hover:text-amber-400 transition-colors">Book Free Demo</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-heading font-bold text-white mb-3 uppercase tracking-wider text-xs">Contact & Hours</h4>
+            <ul class="space-y-2 text-xs text-slate-300">
+              <li><strong class="text-white">Helpline:</strong> <a href="tel:+919315071619" class="text-blue-300 font-bold hover:underline">+91 9315071619</a></li>
+              <li><strong class="text-white">Daily Timings:</strong> 10:00 AM – 12:00 PM</li>
+              <li><strong class="text-white">Address:</strong> Lakshya Institute Academic Center</li>
+              <li class="pt-1">
+                <a href="https://wa.me/919315071619?text=Hello%20Deepak%20Sir,%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class%20at%20Lakshya%20Institute." target="_blank" class="inline-flex items-center gap-1.5 text-emerald-400 font-bold hover:underline">
+                  <span>💬 WhatsApp Direct Inquiry</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+          <p>© 2026 Lakshya Institute. All Rights Reserved.</p>
+          <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-amber-400 transition-colors">
+            Back to top ↑
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.jsx"></script>
+
+  <script>
+    const mobileMenuBtnRoot = document.getElementById('mobile-menu-btn-root');
+    const mobileCloseBtnRoot = document.getElementById('mobile-close-btn-root');
+    const mobileBackdropRoot = document.getElementById('mobile-backdrop-root');
+    const mobileMenuRoot = document.getElementById('mobile-menu-root');
+    const mobileNavLinksRoot = document.querySelectorAll('.mobile-nav-link-root');
+
+    function openMobileMenuRoot() { if (mobileMenuRoot) mobileMenuRoot.classList.remove('hidden'); }
+    function closeMobileMenuRoot() { if (mobileMenuRoot) mobileMenuRoot.classList.add('hidden'); }
+
+    if (mobileMenuBtnRoot) mobileMenuBtnRoot.addEventListener('click', openMobileMenuRoot);
+    if (mobileCloseBtnRoot) mobileCloseBtnRoot.addEventListener('click', closeMobileMenuRoot);
+    if (mobileBackdropRoot) mobileBackdropRoot.addEventListener('click', closeMobileMenuRoot);
+    mobileNavLinksRoot.forEach(link => link.addEventListener('click', closeMobileMenuRoot));
+
+    const formRoot = document.getElementById('demo-form-root');
+    const nameInputRoot = document.getElementById('input-studentName-root');
+    const phoneInputRoot = document.getElementById('input-phone-root');
+    const classInputRoot = document.getElementById('input-class-root');
+    const targetInputRoot = document.getElementById('input-target-root');
+    const errorNameRoot = document.getElementById('error-studentName-root');
+    const errorPhoneRoot = document.getElementById('error-phone-root');
+    const successBoxRoot = document.getElementById('demo-success-box-root');
+    const submitBtnRoot = document.getElementById('submit-demo-btn-root');
+    const bookAnotherBtnRoot = document.getElementById('book-another-btn-root');
+
+    if (formRoot) {
+      formRoot.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let isValid = true;
+
+        if (!nameInputRoot.value.trim() || nameInputRoot.value.trim().length < 2) {
+          errorNameRoot.classList.remove('hidden');
+          nameInputRoot.classList.add('border-red-500');
+          isValid = false;
+        } else {
+          errorNameRoot.classList.add('hidden');
+          nameInputRoot.classList.remove('border-red-500');
+        }
+
+        const cleanPhone = phoneInputRoot.value.replace(/\D/g, '');
+        if (!cleanPhone || cleanPhone.length !== 10 || !/^[6-9]\d{9}$/.test(cleanPhone)) {
+          errorPhoneRoot.classList.remove('hidden');
+          phoneInputRoot.classList.add('border-red-500');
+          isValid = false;
+        } else {
+          errorPhoneRoot.classList.add('hidden');
+          phoneInputRoot.classList.remove('border-red-500');
+        }
+
+        if (isValid) {
+          const studentName = nameInputRoot.value.trim();
+          const phone = cleanPhone;
+          const studentClass = classInputRoot.value;
+          const targetExam = targetInputRoot.value;
+          const selectedMode = document.querySelector('input[name="classModeRoot"]:checked').value;
+
+          submitBtnRoot.disabled = true;
+          submitBtnRoot.textContent = 'Reserving Your Free Slot...';
+
+          setTimeout(() => {
+            document.getElementById('success-student-name-root').textContent = studentName;
+            document.getElementById('summary-name-root').textContent = studentName;
+            document.getElementById('summary-phone-root').textContent = phone;
+            document.getElementById('summary-class-root').textContent = 'Class ' + studentClass + ' • ' + targetExam;
+            document.getElementById('summary-mode-root').textContent = selectedMode;
+
+            const waUrl = 'https://wa.me/919315071619?text=Hi%20Deepak%20Sir,%20I%20just%20booked%20a%20Free%20Demo%20for%20' +
+              encodeURIComponent(studentName) + '%20(Class%20' + encodeURIComponent(studentClass) + ',%20' + encodeURIComponent(targetExam) +
+              ',%20' + encodeURIComponent(selectedMode) + ').%20Please%20confirm%20my%20slot!';
+            document.getElementById('whatsapp-confirm-btn-root').href = waUrl;
+
+            formRoot.classList.add('hidden');
+            successBoxRoot.classList.remove('hidden');
+          }, 350);
+        }
+      });
+    }
+
+    if (bookAnotherBtnRoot) {
+      bookAnotherBtnRoot.addEventListener('click', () => {
+        formRoot.reset();
+        submitBtnRoot.disabled = false;
+        submitBtnRoot.textContent = 'Claim 2-Day Free Demo Pass Now';
+        successBoxRoot.classList.add('hidden');
+        formRoot.classList.remove('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
